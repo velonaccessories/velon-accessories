@@ -682,3 +682,78 @@ dialog.lightbox img {
   .form-foot .btn { width: auto; }
   .form-note { flex: 1 1 240px; }
 }
+
+/* Photo galleries inside product cards */
+.card-media.has-gallery { cursor: zoom-in; }
+
+.card-media .shots {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  direction: ltr;
+}
+
+.card-media .shots::-webkit-scrollbar { display: none; }
+
+.card-media .shots img {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  scroll-snap-align: start;
+  transform: none;
+}
+
+.card-media.has-gallery:hover img { transform: none; }
+
+.card-media .dots {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.card-media .dots i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.42);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.28);
+  transition: background 0.2s ease;
+}
+
+.card-media .dots i.on { background: #fff; }
+
+dialog.lightbox { position: relative; }
+
+.lightbox-nav {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: rgba(8, 18, 31, 0.74);
+  color: var(--cream);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lightbox-nav.prev { inset-inline-start: 20px; }
+.lightbox-nav.next { inset-inline-end: 20px; }
+.lightbox-nav[hidden] { display: none; }

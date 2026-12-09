@@ -177,23 +177,62 @@ var VELON_CONFIG = {
     var boxImg = document.getElementById('lightbox-img');
     var boxName = document.getElementById('lightbox-name');
     var boxPost = document.getElementById('lightbox-post');
+    var boxPrev = document.getElementById('lightbox-prev');
+    var boxNext = document.getElementById('lightbox-next');
+    var shots = [];
+    var shotIndex = 0;
+
+    function showShot(i) {
+      if (!shots.length) return;
+      shotIndex = (i + shots.length) % shots.length;
+      boxImg.src = shots[shotIndex].src;
+      boxImg.alt = shots[shotIndex].alt || '';
+      var many = shots.length > 1;
+      if (boxPrev) boxPrev.hidden = !many;
+      if (boxNext) boxNext.hidden = !many;
+    }
 
     document.querySelectorAll('.card-media').forEach(function (button) {
       button.addEventListener('click', function () {
         var card = button.closest('.card');
-        var img = button.querySelector('img');
-        boxImg.src = button.getAttribute('data-full');
-        boxImg.alt = img ? img.alt : '';
+        var strip = button.querySelector('.shots');
+        var startIndex = 0;
+        if (strip && strip.clientWidth) {
+          startIndex = Math.round(Math.abs(strip.scrollLeft) / strip.clientWidth);
+        }
+        shots = Array.prototype.map.call(button.querySelectorAll('img'), function (img) {
+          return { src: img.currentSrc || img.src, alt: img.alt };
+        });
         boxName.textContent = card ? card.getAttribute('data-name') : '';
         boxPost.href = button.getAttribute('data-post') || '#';
+        showShot(startIndex);
         track('photo-open', { piece: card ? card.getAttribute('data-slug') : '' });
         lightbox.showModal();
       });
     });
 
+    if (boxPrev) boxPrev.addEventListener('click', function () { showShot(shotIndex - 1); });
+    if (boxNext) boxNext.addEventListener('click', function () { showShot(shotIndex + 1); });
+    lightbox.addEventListener('keydown', function (event) {
+      if (event.key === 'ArrowRight') showShot(shotIndex + 1);
+      if (event.key === 'ArrowLeft') showShot(shotIndex - 1);
+    });
+
     document.getElementById('lightbox-close').addEventListener('click', function () { lightbox.close(); });
     lightbox.addEventListener('click', function (event) { if (event.target === lightbox) lightbox.close(); });
   }
+
+  /* dots under swipeable card photos */
+  document.querySelectorAll('.card-media .shots').forEach(function (strip) {
+    var dots = strip.parentElement.querySelector('.dots');
+    if (!dots) return;
+    strip.addEventListener('scroll', function () {
+      var index = Math.round(Math.abs(strip.scrollLeft) / strip.clientWidth);
+      Array.prototype.forEach.call(dots.children, function (dot, j) {
+        dot.classList.toggle('on', j === index);
+      });
+    }, { passive: true });
+  });
 
   document.querySelectorAll('[data-year]').forEach(function (el) {
     el.textContent = String(new Date().getFullYear());
