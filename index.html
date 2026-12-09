@@ -3,566 +3,444 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b1a2e">
-<title>VELON Accessories — قائمة الأسعار</title>
-<meta name="description" content="قائمة أسعار VELON Accessories. سلاسل وإسوارات، الأسعار بالجنيه المصري. اطلب من انستجرام @velon_accessories.">
-<meta property="og:title" content="VELON Accessories — قائمة الأسعار">
+<meta name="theme-color" content="#08121f">
+<title>VELON Accessories — إكسسوارات بتعيش معاك</title>
+<meta name="description" content="سلاسل وإسوارات VELON. الأسعار بالجنيه المصري، توصيل لكل محافظات مصر، والطلب من انستجرام @velon_accessories.">
+<meta property="og:title" content="VELON Accessories — إكسسوارات بتعيش معاك">
 <meta property="og:description" content="سلاسل وإسوارات، الأسعار بالجنيه المصري. اطلب من @velon_accessories على انستجرام.">
 <meta property="og:type" content="website">
-<style>
-  :root {
-    --navy: #0b1a2e;
-    --gold: #c9a86a;
-    --gold-soft: #e3c99a;
-    --cream: #f3ece0;
-    --muted: #a8b3c3;
-    --line: rgba(201, 168, 106, 0.22);
-    --display: "Didot", "Bodoni MT", "Playfair Display", Georgia, "Times New Roman", serif;
-    --text: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, "Noto Naskh Arabic", "Geeza Pro", Arial, sans-serif;
-  }
-
-  * { box-sizing: border-box; }
-
-  html { -webkit-text-size-adjust: 100%; }
-
-  body {
-    margin: 0;
-    background: var(--navy);
-    color: var(--cream);
-    font-family: var(--text);
-    -webkit-font-smoothing: antialiased;
-    -webkit-tap-highlight-color: transparent;
-  }
-
-  .page {
-    max-width: 620px;
-    margin: 0 auto;
-    padding: 44px 18px 56px;
-  }
-
-  /* Masthead */
-  .masthead {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 12px;
-  }
-
-  .wordmark {
-    margin: 0;
-    font-family: var(--display);
-    font-weight: 400;
-    font-size: 40px;
-    line-height: 1;
-    letter-spacing: 0.34em;
-    text-indent: 0.34em;
-    color: var(--cream);
-    direction: ltr;
-    unicode-bidi: isolate;
-    white-space: nowrap;
-  }
-
-  .kicker {
-    margin: 0;
-    font-family: var(--text);
-    font-size: 11px;
-    font-weight: 600;
-    line-height: 1;
-    letter-spacing: 0.42em;
-    text-indent: 0.42em;
-    text-transform: uppercase;
-    color: var(--gold);
-    direction: ltr;
-    unicode-bidi: isolate;
-    white-space: nowrap;
-  }
-
-  .intro {
-    margin: 4px 0 0;
-    max-width: 32ch;
-    font-size: 14px;
-    line-height: 24px;
-    color: var(--muted);
-  }
-
-  .rule {
-    width: 44px;
-    height: 1px;
-    margin: 4px auto 0;
-    background: var(--gold);
-    opacity: 0.75;
-  }
-
-  /* Instagram button */
-  .cta {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    min-height: 56px;
-    margin: 22px 0 0;
-    padding: 13px 20px;
-    border: 1px solid var(--gold);
-    border-radius: 2px;
-    background: rgba(201, 168, 106, 0.08);
-    color: var(--gold-soft);
-    text-decoration: none;
-    transition: background 0.15s ease;
-  }
-
-  .cta:active { background: rgba(201, 168, 106, 0.18); }
-
-  .cta svg { flex: 0 0 auto; }
-
-  .cta-text {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 3px;
-    line-height: 1.2;
-  }
-
-  .cta-label { font-size: 14px; font-weight: 500; color: var(--cream); }
-
-  .cta-handle {
-    direction: ltr;
-    unicode-bidi: isolate;
-    font-size: 15px;
-    font-weight: 700;
-    letter-spacing: 0.02em;
-    color: var(--gold-soft);
-  }
-
-  /* Price list */
-  .prices { margin-top: 34px; }
-
-  .section-label {
-    margin: 0 0 6px;
-    font-size: 12px;
-    line-height: 1;
-    letter-spacing: 0.24em;
-    color: var(--gold);
-    font-weight: 500;
-  }
-
-  .hint {
-    margin: 0 0 8px;
-    font-size: 12px;
-    line-height: 19px;
-    color: var(--muted);
-    opacity: 0.9;
-  }
-
-  .item {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    min-height: 92px;
-    padding: 12px 0;
-    border-bottom: 1px solid var(--line);
-    color: inherit;
-  }
-
-  .item:last-of-type { border-bottom: 0; }
-
-  .thumb {
-    flex: 0 0 62px;
-    width: 62px;
-    height: 62px;
-    display: block;
-    position: relative;
-  }
-
-  .thumb img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
-  }
-
-  a.thumb:active { opacity: 0.75; }
-
-  /* the small dot that marks a photo as a link to the post */
-  a.thumb::after {
-    content: "";
-    position: absolute;
-    inset-inline-start: -1px;
-    bottom: -1px;
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: var(--gold);
-    opacity: 0.85;
-  }
-
-  .item-link {
-    flex: 1 1 auto;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 3px;
-    color: inherit;
-    text-decoration: none;
-    padding: 8px 0;
-  }
-
-  .item-top {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 10px;
-    width: 100%;
-  }
-
-  .item-link:active { background: rgba(201, 168, 106, 0.06); }
-
-  .item-main { min-width: 0; }
-
-  .item-name {
-    margin: 0;
-    font-weight: 600;
-    font-size: 14.5px;
-    line-height: 21px;
-    letter-spacing: 0.01em;
-    color: var(--cream);
-    direction: ltr;
-    text-align: right;
-    unicode-bidi: isolate;
-  }
-
-  .item-detail {
-    margin: 0;
-    font-size: 12.5px;
-    line-height: 19px;
-    color: var(--muted);
-  }
-
-  .item-price {
-    margin: 0;
-    flex: 0 0 auto;
-    font-weight: 700;
-    font-size: 14.5px;
-    letter-spacing: 0.01em;
-    color: var(--gold-soft);
-    white-space: nowrap;
-  }
-
-  .item-price small {
-    font-size: 12px;
-    font-weight: 500;
-    margin-inline-start: 3px;
-  }
-
-  /* Share-the-photo button (customers attach it to their DM) */
-  .share {
-    flex: 0 0 36px;
-    width: 36px;
-    height: 36px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border: 1px solid var(--line);
-    border-radius: 50%;
-    color: var(--gold-soft);
-    cursor: pointer;
-  }
-
-  .share:active { background: rgba(201, 168, 106, 0.16); }
-
-  /* Closing */
-  .order {
-    margin-top: 30px;
-    padding-top: 24px;
-    border-top: 1px solid var(--line);
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .note {
-    margin: 0;
-    font-size: 12.5px;
-    line-height: 20px;
-    color: var(--muted);
-  }
-
-  .checked {
-    margin: 0;
-    font-size: 11px;
-    line-height: 16px;
-    letter-spacing: 0.1em;
-    color: var(--gold);
-    opacity: 0.85;
-  }
-
-  /* Toast */
-  .toast {
-    position: fixed;
-    inset-inline: 16px;
-    bottom: 20px;
-    z-index: 10;
-    margin: 0 auto;
-    max-width: 420px;
-    padding: 14px 18px;
-    border: 1px solid var(--gold);
-    background: #12263c;
-    color: var(--cream);
-    font-size: 13.5px;
-    line-height: 20px;
-    text-align: center;
-    border-radius: 2px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-    opacity: 0;
-    transform: translateY(10px);
-    pointer-events: none;
-    transition: opacity 0.18s ease, transform 0.18s ease;
-  }
-
-  .toast.show { opacity: 1; transform: translateY(0); }
-
-  @media (min-width: 480px) {
-    .page { padding: 56px 24px 64px; }
-    .wordmark { font-size: 46px; }
-    .thumb, .thumb img { width: 70px; height: 70px; }
-    .thumb { flex-basis: 70px; }
-    .item-name { font-size: 16px; }
-    .item-price { font-size: 16px; }
-    .cta { font-size: 15px; }
-  }
-</style>
+<meta property="og:locale" content="ar_EG">
+<link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <main class="page">
-    <header class="masthead">
-      <h1 class="wordmark">VELON</h1>
-      <p class="kicker">Accessories</p>
-      <p class="intro">إكسسوارات تعيش معاك. الأسعار بالجنيه المصري.</p>
-      <div class="rule" aria-hidden="true"></div>
-    </header>
 
-    <a class="cta" href="https://www.instagram.com/velon_accessories/" target="_blank" rel="noopener">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <rect x="3" y="3" width="18" height="18" rx="5"></rect>
-        <circle cx="12" cy="12" r="4"></circle>
-        <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"></circle>
-      </svg>
-      <span class="cta-text">
-        <span class="cta-label">صفحتنا على انستجرام</span>
-        <span class="cta-handle">@velon_accessories</span>
-      </span>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">VELON</span>
+      <span class="brand-sub">Accessories</span>
     </a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#pieces">القطع</a>
+      <a href="#delivery">التوصيل والدفع</a>
+      <a href="#order">اطلب</a>
+      <a href="#faq">أسئلة شائعة</a>
+    </nav>
+    <a class="header-cta" href="#order">اطلب دلوقتي</a>
+  </div>
+</header>
 
-    <section class="prices" aria-labelledby="prices-label">
-      <h2 class="section-label" id="prices-label">الأسعار</h2>
-      <p class="hint">دوس على الصورة تفتح بوست القطعة على انستجرام. دوس على الاسم أو السعر يفتح الشات ومعاه رسالة الطلب في الكوبي.</p>
+<main>
+  <section class="wrap hero">
+    <h1>إكسسوارات بتعيش معاك</h1>
+    <p>سلاسل وإسوارات بتلمع في كل التفاصيل. اختار قطعتك، اكتب عددك، وابعتلنا الطلب في رسالة واحدة.</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="#order">اطلب دلوقتي</a>
+      <a class="btn btn-ghost" href="#pieces">شوف القطع</a>
+    </div>
 
-      <div class="item">
-        <a class="thumb" href="https://www.instagram.com/reel/Dgf2EiMOUHX/" target="_blank" rel="noopener" data-post="tennis-bracelet" aria-label="بوست Tennis bracelet على انستجرام">
-          <img src="assets/piece-tennis.png" alt="إسوارة تنس ذهبية بصف من الحجر الشفاف" loading="lazy" width="288" height="288">
-        </a>
-        <a class="item-link" href="https://ig.me/m/velon_accessories" data-order="مهتم بـ Tennis bracelet - 100 EGP" data-slug="tennis-bracelet">
-          <span class="item-top"><span class="item-name">Tennis bracelet</span><span class="item-price">100<small>جنيه</small></span></span>
-            <span class="item-detail">ذهبي وردي / ذهبي أصفر</span>
-        </a>
-        <span class="share" role="button" tabindex="0" aria-label="مشاركة صورة Tennis bracelet" data-img="assets/piece-tennis.png" data-name="Tennis bracelet">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 16V4"></path><path d="M7 9l5-5 5 5"></path><path d="M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"></path>
-          </svg>
-        </span>
+    <ul class="trust">
+      <li>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"></path><path d="M14 10h4l3 3v3h-7z"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17.5" cy="18" r="1.6"></circle></svg>
+        توصيل لكل محافظات مصر
+      </li>
+      <li>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2"></path><path d="M4 4v5h5"></path></svg>
+        استبدال خلال ٣ أيام
+      </li>
+      <li>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"></rect><path d="M2.5 10h19"></path></svg>
+        كاش عند الاستلام أو تحويل
+      </li>
+    </ul>
+  </section>
+
+  <section class="wrap section" id="pieces">
+    <div class="section-head">
+      <h2>القطع</h2>
+      <p>دوس على الصورة تشوفها أكبر. اختار اللون والعدد، وبعدين اطلب دلوقتي.</p>
+      <div class="rule" aria-hidden="true"></div>
+    </div>
+
+    <h3 class="subhead">إسوارات</h3>
+    <div class="grid">
+
+      <article class="card" data-slug="tennis-bracelet" data-name="Tennis bracelet" data-price="100">
+        <button class="card-media" type="button" data-full="assets/piece-tennis.png" data-post="https://www.instagram.com/reel/Dgf2EiMOUHX/" aria-label="صوّر Tennis bracelet بحجم أكبر">
+          <img src="assets/piece-tennis.png" alt="إسوارة تنس ذهبية بصف من الحجر الشفاف" width="288" height="288">
+        </button>
+        <div class="card-body">
+          <div class="card-head">
+            <h4 class="card-name">Tennis bracelet</h4>
+            <p class="price">100<small>جنيه</small></p>
+          </div>
+          <div class="variants" role="group" aria-label="اختار اللون">
+            <button class="variant" type="button" aria-pressed="false">ذهبي وردي</button>
+            <button class="variant" type="button" aria-pressed="false">ذهبي أصفر</button>
+          </div>
+          <div class="card-foot">
+            <div class="qty">
+              <button type="button" data-step="-1" aria-label="قلل العدد" disabled>−</button>
+              <output aria-live="polite">1</output>
+              <button type="button" data-step="1" aria-label="زود العدد">+</button>
+            </div>
+            <a class="btn-order" href="https://ig.me/m/velon_accessories" data-order>اطلب دلوقتي</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-slug="vine-bracelet" data-name="Vine bracelet" data-price="150">
+        <button class="card-media" type="button" data-full="assets/piece-vine.png" data-post="https://www.instagram.com/reel/DgdC5DcOiq0/" aria-label="صوّر Vine bracelet بحجم أكبر">
+          <img src="assets/piece-vine.png" alt="إسوارة فين بحجر بينك وتفاصيل ورق شجر" width="288" height="288">
+        </button>
+        <div class="card-body">
+          <div class="card-head">
+            <h4 class="card-name">Vine bracelet</h4>
+            <p class="price">150<small>جنيه</small></p>
+          </div>
+          <div class="variants" role="group" aria-label="اختار اللون">
+            <button class="variant" type="button" aria-pressed="false">بينك</button>
+            <button class="variant" type="button" aria-pressed="false">أزرق</button>
+            <button class="variant" type="button" aria-pressed="false">أبيض</button>
+          </div>
+          <div class="card-foot">
+            <div class="qty">
+              <button type="button" data-step="-1" aria-label="قلل العدد" disabled>−</button>
+              <output aria-live="polite">1</output>
+              <button type="button" data-step="1" aria-label="زود العدد">+</button>
+            </div>
+            <a class="btn-order" href="https://ig.me/m/velon_accessories" data-order>اطلب دلوقتي</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <h3 class="subhead">سلاسل</h3>
+    <div class="grid">
+
+      <article class="card" data-slug="swan-necklace" data-name="Swan necklace" data-price="100">
+        <button class="card-media" type="button" data-full="assets/piece-swan.png" data-post="https://www.instagram.com/reel/DgarqP0Oety/" aria-label="صوّر Swan necklace بحجم أكبر">
+          <img src="assets/piece-swan.png" alt="سلسلة بمدالية بجعة ذهبية" width="288" height="288" loading="lazy">
+        </button>
+        <div class="card-body">
+          <div class="card-head">
+            <h4 class="card-name">Swan necklace</h4>
+            <p class="price">100<small>جنيه</small></p>
+          </div>
+          <div class="variants" role="group" aria-label="اختار اللون">
+            <button class="variant" type="button" aria-pressed="false">شفاف</button>
+            <button class="variant" type="button" aria-pressed="false">سادة</button>
+            <button class="variant" type="button" aria-pressed="false">موف</button>
+          </div>
+          <div class="card-foot">
+            <div class="qty">
+              <button type="button" data-step="-1" aria-label="قلل العدد" disabled>−</button>
+              <output aria-live="polite">1</output>
+              <button type="button" data-step="1" aria-label="زود العدد">+</button>
+            </div>
+            <a class="btn-order" href="https://ig.me/m/velon_accessories" data-order>اطلب دلوقتي</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-slug="dangling-stars-necklace" data-name="Dangling Stars Necklace" data-price="100">
+        <button class="card-media" type="button" data-full="assets/piece-starfish.png" data-post="https://www.instagram.com/velon_accessories/p/DgVogOgAGtR/" aria-label="صوّر Dangling Stars Necklace بحجم أكبر">
+          <img src="assets/piece-starfish.png" alt="سلسلة بخمس نجوم بحر ذهبية" width="288" height="288" loading="lazy">
+        </button>
+        <div class="card-body">
+          <div class="card-head">
+            <h4 class="card-name">Dangling Stars Necklace</h4>
+            <p class="price">100<small>جنيه</small></p>
+          </div>
+          <div class="card-foot">
+            <div class="qty">
+              <button type="button" data-step="-1" aria-label="قلل العدد" disabled>−</button>
+              <output aria-live="polite">1</output>
+              <button type="button" data-step="1" aria-label="زود العدد">+</button>
+            </div>
+            <a class="btn-order" href="https://ig.me/m/velon_accessories" data-order>اطلب دلوقتي</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-slug="north-star-necklace" data-name="North star necklace" data-price="100">
+        <button class="card-media" type="button" data-full="assets/piece-north-star.png" data-post="https://www.instagram.com/velon_accessories/p/DgYLE4JgPwy/" aria-label="صوّر North star necklace بحجم أكبر">
+          <img src="assets/piece-north-star.png" alt="سلسلة بمدالية نجمة شمال ذهبية" width="288" height="288" loading="lazy">
+        </button>
+        <div class="card-body">
+          <div class="card-head">
+            <h4 class="card-name">North star necklace</h4>
+            <p class="price">100<small>جنيه</small></p>
+          </div>
+          <div class="card-foot">
+            <div class="qty">
+              <button type="button" data-step="-1" aria-label="قلل العدد" disabled>−</button>
+              <output aria-live="polite">1</output>
+              <button type="button" data-step="1" aria-label="زود العدد">+</button>
+            </div>
+            <a class="btn-order" href="https://ig.me/m/velon_accessories" data-order>اطلب دلوقتي</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-slug="butterfly-necklace" data-name="Butterfly necklace" data-price="100">
+        <button class="card-media" type="button" data-full="assets/piece-butterfly.png" data-post="https://www.instagram.com/velon_accessories/p/DgaepmAgPUP/" aria-label="صوّر Butterfly necklace بحجم أكبر">
+          <img src="assets/piece-butterfly.png" alt="سلسلة بمدالية فراشة ذهبية بتفاصيل ورق" width="288" height="288" loading="lazy">
+        </button>
+        <div class="card-body">
+          <div class="card-head">
+            <h4 class="card-name">Butterfly necklace</h4>
+            <p class="price">100<small>جنيه</small></p>
+          </div>
+          <div class="card-foot">
+            <div class="qty">
+              <button type="button" data-step="-1" aria-label="قلل العدد" disabled>−</button>
+              <output aria-live="polite">1</output>
+              <button type="button" data-step="1" aria-label="زود العدد">+</button>
+            </div>
+            <a class="btn-order" href="https://ig.me/m/velon_accessories" data-order>اطلب دلوقتي</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-slug="flower-charm-necklace" data-name="Flower charm necklace" data-price="110">
+        <button class="card-media" type="button" data-full="assets/piece-flower.png" data-post="https://www.instagram.com/reel/DgVUhdWAM0I/" aria-label="صوّر Flower charm necklace بحجم أكبر">
+          <img src="assets/piece-flower.png" alt="سلسلة بدلاية وردة وتاج ذهبي" width="288" height="288" loading="lazy">
+        </button>
+        <div class="card-body">
+          <div class="card-head">
+            <h4 class="card-name">Flower charm necklace</h4>
+            <p class="price">110<small>جنيه</small></p>
+          </div>
+          <div class="card-foot">
+            <div class="qty">
+              <button type="button" data-step="-1" aria-label="قلل العدد" disabled>−</button>
+              <output aria-live="polite">1</output>
+              <button type="button" data-step="1" aria-label="زود العدد">+</button>
+            </div>
+            <a class="btn-order" href="https://ig.me/m/velon_accessories" data-order>اطلب دلوقتي</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="wrap section" id="order">
+    <div class="section-head">
+      <h2>اطلب أوردرك</h2>
+      <p>اكتب بياناتك وابعت الطلب، وهنرد عليك على انستجرام نأكد القطعة والشحن.</p>
+      <div class="rule" aria-hidden="true"></div>
+    </div>
+
+    <form class="order-form" id="order-form" novalidate>
+      <input type="hidden" name="access_key" value="62cccf92-3de1-409a-92cf-5c27f847c889">
+      <input type="hidden" name="subject" value="طلب جديد من موقع VELON">
+      <input type="hidden" name="from_name" value="موقع VELON">
+
+      <div class="field-row">
+        <label class="field">
+          <span>الاسم</span>
+          <input type="text" name="الاسم" autocomplete="name" placeholder="اسمك" required>
+        </label>
+        <label class="field">
+          <span>رقم الموبايل</span>
+          <input type="tel" name="الموبايل" inputmode="tel" dir="ltr" placeholder="01xxxxxxxxx" autocomplete="tel" required>
+        </label>
       </div>
 
-      <div class="item">
-        <a class="thumb" href="https://www.instagram.com/reel/DgdC5DcOiq0/" target="_blank" rel="noopener" data-post="vine-bracelet" aria-label="بوست Vine bracelet على انستجرام">
-          <img src="assets/piece-vine.png" alt="إسوارة فين بحجر بينك وتفاصيل ورق شجر" loading="lazy" width="288" height="288">
-        </a>
-        <a class="item-link" href="https://ig.me/m/velon_accessories" data-order="مهتم بـ Vine bracelet - 150 EGP" data-slug="vine-bracelet">
-          <span class="item-top"><span class="item-name">Vine bracelet</span><span class="item-price">150<small>جنيه</small></span></span>
-            <span class="item-detail">بينك / أزرق / أبيض</span>
-        </a>
-        <span class="share" role="button" tabindex="0" aria-label="مشاركة صورة Vine bracelet" data-img="assets/piece-vine.png" data-name="Vine bracelet">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 16V4"></path><path d="M7 9l5-5 5 5"></path><path d="M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"></path>
-          </svg>
-        </span>
+      <div class="field-row">
+        <label class="field">
+          <span>المحافظة</span>
+          <select name="المحافظة" required>
+            <option value="">اختار المحافظة</option>
+              <option value="القاهرة">القاهرة</option>
+              <option value="الجيزة">الجيزة</option>
+              <option value="الإسكندرية">الإسكندرية</option>
+              <option value="القليوبية">القليوبية</option>
+              <option value="الشرقية">الشرقية</option>
+              <option value="الدقهلية">الدقهلية</option>
+              <option value="البحيرة">البحيرة</option>
+              <option value="المنوفية">المنوفية</option>
+              <option value="الغربية">الغربية</option>
+              <option value="كفر الشيخ">كفر الشيخ</option>
+              <option value="دمياط">دمياط</option>
+              <option value="بورسعيد">بورسعيد</option>
+              <option value="الإسماعيلية">الإسماعيلية</option>
+              <option value="السويس">السويس</option>
+              <option value="شمال سيناء">شمال سيناء</option>
+              <option value="جنوب سيناء">جنوب سيناء</option>
+              <option value="بني سويف">بني سويف</option>
+              <option value="الفيوم">الفيوم</option>
+              <option value="المنيا">المنيا</option>
+              <option value="أسيوط">أسيوط</option>
+              <option value="سوهاج">سوهاج</option>
+              <option value="قنا">قنا</option>
+              <option value="الأقصر">الأقصر</option>
+              <option value="أسوان">أسوان</option>
+              <option value="البحر الأحمر">البحر الأحمر</option>
+              <option value="الوادي الجديد">الوادي الجديد</option>
+              <option value="مطروح">مطروح</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>القطعة</span>
+          <select name="القطعة" id="order-item" required>
+            <option value="">اختار القطعة</option>
+              <option value="tennis-bracelet" data-price="100" data-variants="ذهبي وردي|ذهبي أصفر">Tennis bracelet — 100 جنيه</option>
+              <option value="vine-bracelet" data-price="150" data-variants="بينك|أزرق|أبيض">Vine bracelet — 150 جنيه</option>
+              <option value="swan-necklace" data-price="100" data-variants="شفاف|سادة|موف">Swan necklace — 100 جنيه</option>
+              <option value="dangling-stars-necklace" data-price="100" data-variants="">Dangling Stars Necklace — 100 جنيه</option>
+              <option value="north-star-necklace" data-price="100" data-variants="">North star necklace — 100 جنيه</option>
+              <option value="butterfly-necklace" data-price="100" data-variants="">Butterfly necklace — 100 جنيه</option>
+              <option value="flower-charm-necklace" data-price="110" data-variants="">Flower charm necklace — 110 جنيه</option>
+          </select>
+        </label>
       </div>
 
-      <div class="item">
-        <a class="thumb" href="https://www.instagram.com/reel/DgarqP0Oety/" target="_blank" rel="noopener" data-post="swan-necklace" aria-label="بوست Swan necklace على انستجرام">
-          <img src="assets/piece-swan.png" alt="سلسلة بمدالية بجعة ذهبية على رقبة عرض" loading="lazy" width="288" height="288">
-        </a>
-        <a class="item-link" href="https://ig.me/m/velon_accessories" data-order="مهتم بـ Swan necklace - 100 EGP" data-slug="swan-necklace">
-          <span class="item-top"><span class="item-name">Swan necklace</span><span class="item-price">100<small>جنيه</small></span></span>
-            <span class="item-detail">شفاف / سادة / موف</span>
-        </a>
-        <span class="share" role="button" tabindex="0" aria-label="مشاركة صورة Swan necklace" data-img="assets/piece-swan.png" data-name="Swan necklace">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 16V4"></path><path d="M7 9l5-5 5 5"></path><path d="M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"></path>
-          </svg>
-        </span>
+      <div class="field-row">
+        <label class="field">
+          <span>اللون</span>
+          <select name="اللون" id="order-variant">
+            <option value="">مش محدد</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>العدد</span>
+          <input type="number" name="العدد" id="order-qty" min="1" max="20" value="1" required>
+        </label>
       </div>
 
-      <div class="item">
-        <a class="thumb" href="https://www.instagram.com/velon_accessories/p/DgVogOgAGtR/" target="_blank" rel="noopener" data-post="dangling-stars-necklace" aria-label="بوست Dangling Stars Necklace على انستجرام">
-          <img src="assets/piece-starfish.png" alt="سلسلة بخمس نجوم بحر ذهبية" loading="lazy" width="288" height="288">
-        </a>
-        <a class="item-link" href="https://ig.me/m/velon_accessories" data-order="مهتم بـ Dangling Stars Necklace - 100 EGP" data-slug="dangling-stars-necklace">
-          <span class="item-top"><span class="item-name">Dangling Stars Necklace</span><span class="item-price">100<small>جنيه</small></span></span>
-        </a>
-        <span class="share" role="button" tabindex="0" aria-label="مشاركة صورة Dangling Stars Necklace" data-img="assets/piece-starfish.png" data-name="Dangling Stars Necklace">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 16V4"></path><path d="M7 9l5-5 5 5"></path><path d="M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"></path>
-          </svg>
-        </span>
+      <label class="field">
+        <span>العنوان بالتفصيل</span>
+        <textarea name="العنوان" rows="2" placeholder="الشارع، رقم العمارة، الدور، علامة مميزة" required></textarea>
+      </label>
+
+      <fieldset class="field">
+        <legend>طريقة الدفع</legend>
+        <div class="pay-options">
+          <label><input type="radio" name="طريقة الدفع" value="كاش عند الاستلام" required> كاش عند الاستلام</label>
+          <label><input type="radio" name="طريقة الدفع" value="إنستاباي"> إنستاباي</label>
+          <label><input type="radio" name="طريقة الدفع" value="محفظة موبايل"> محفظة موبايل</label>
+        </div>
+      </fieldset>
+
+      <label class="field">
+        <span>ملاحظات (اختياري)</span>
+        <textarea name="ملاحظات" rows="2" placeholder="أي تفاصيل تحب تضيفها"></textarea>
+      </label>
+
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <div class="form-foot">
+        <p class="form-note" id="order-total">الشحن بيتحسب حسب المحافظة، وهنأكدلك الإجمالي قبل الدفع.</p>
+        <button type="submit" class="btn btn-gold" id="order-submit">ابعت الطلب</button>
       </div>
+      <p class="form-status" id="order-status" role="status" aria-live="polite"></p>
+      <p class="form-alt">مش عايز تملا الفورم؟ <a href="https://ig.me/m/velon_accessories" target="_blank" rel="noopener">ابعتلنا على انستجرام</a>.</p>
+    </form>
+  </section>
 
-      <div class="item">
-        <a class="thumb" href="https://www.instagram.com/velon_accessories/p/DgYLE4JgPwy/" target="_blank" rel="noopener" data-post="north-star-necklace" aria-label="بوست North star necklace على انستجرام">
-          <img src="assets/piece-north-star.png" alt="سلسلة بمدالية نجمة شمال ذهبية" loading="lazy" width="288" height="288">
-        </a>
-        <a class="item-link" href="https://ig.me/m/velon_accessories" data-order="مهتم بـ North star necklace - 100 EGP" data-slug="north-star-necklace">
-          <span class="item-top"><span class="item-name">North star necklace</span><span class="item-price">100<small>جنيه</small></span></span>
-        </a>
-        <span class="share" role="button" tabindex="0" aria-label="مشاركة صورة North star necklace" data-img="assets/piece-north-star.png" data-name="North star necklace">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 16V4"></path><path d="M7 9l5-5 5 5"></path><path d="M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"></path>
-          </svg>
-        </span>
+  <section class="wrap section" id="delivery">
+    <div class="section-head">
+      <h2>التوصيل والدفع</h2>
+      <p>كل حاجة بنتفق عليها معاك في الشات قبل ما تدفع أي حاجة.</p>
+      <div class="rule" aria-hidden="true"></div>
+    </div>
+
+    <div class="info-grid">
+      <div class="info">
+        <h3>الشحن</h3>
+        <p>الشحن بيتحسب حسب المحافظة، وبنقولك التكلفة النهائية قبل الدفع. في إسكندرية بنسلّم بإيدنا.</p>
       </div>
-
-      <div class="item">
-        <a class="thumb" href="https://www.instagram.com/velon_accessories/p/DgaepmAgPUP/" target="_blank" rel="noopener" data-post="butterfly-necklace" aria-label="بوست Butterfly necklace على انستجرام">
-          <img src="assets/piece-butterfly.png" alt="سلسلة بمدالية فراشة ذهبية بتفاصيل ورق" loading="lazy" width="288" height="288">
-        </a>
-        <a class="item-link" href="https://ig.me/m/velon_accessories" data-order="مهتم بـ Butterfly necklace - 100 EGP" data-slug="butterfly-necklace">
-          <span class="item-top"><span class="item-name">Butterfly necklace</span><span class="item-price">100<small>جنيه</small></span></span>
-        </a>
-        <span class="share" role="button" tabindex="0" aria-label="مشاركة صورة Butterfly necklace" data-img="assets/piece-butterfly.png" data-name="Butterfly necklace">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 16V4"></path><path d="M7 9l5-5 5 5"></path><path d="M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"></path>
-          </svg>
-        </span>
+      <div class="info">
+        <h3>الدفع</h3>
+        <p>كاش عند الاستلام، أو تحويل على إنستاباي أو محفظة موبايل. الإجمالي النهائي بنأكدلك عليه قبل ما تدفع.</p>
       </div>
-
-      <div class="item">
-        <a class="thumb" href="https://www.instagram.com/reel/DgVUhdWAM0I/" target="_blank" rel="noopener" data-post="flower-charm-necklace" aria-label="بوست Flower charm necklace على انستجرام">
-          <img src="assets/piece-flower.png" alt="سلسلة بدلاية وردة وتاج ذهبي" loading="lazy" width="288" height="288">
-        </a>
-        <a class="item-link" href="https://ig.me/m/velon_accessories" data-order="مهتم بـ Flower charm necklace - 110 EGP" data-slug="flower-charm-necklace">
-          <span class="item-top"><span class="item-name">Flower charm necklace</span><span class="item-price">110<small>جنيه</small></span></span>
-        </a>
-        <span class="share" role="button" tabindex="0" aria-label="مشاركة صورة Flower charm necklace" data-img="assets/piece-flower.png" data-name="Flower charm necklace">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 16V4"></path><path d="M7 9l5-5 5 5"></path><path d="M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"></path>
-          </svg>
-        </span>
+      <div class="info">
+        <h3>الاستبدال</h3>
+        <p>استبدال خلال ٣ أيام من الاستلام لو القطعة مستخدمتش وفي علبتها. <a href="refund.html">التفاصيل</a></p>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="order">
-      <p class="note">للطلب: ابعتلنا رسالة على انستجرام <span dir="ltr">@velon_accessories</span></p>
-      <p class="note">الأسعار قابلة للتغيير.</p>
-      <p class="checked">الأسعار محدثة ٦ ديسمبر ٢٠٢٦</p>
-    </section>
-  </main>
+  <section class="wrap section" id="faq">
+    <div class="section-head">
+      <h2>أسئلة شائعة</h2>
+      <div class="rule" aria-hidden="true"></div>
+    </div>
 
-  <p class="toast" id="toast" role="status" aria-live="polite">تم نسخ الرسالة، الصقها في الشات</p>
+    <div class="faq">
+      <details>
+        <summary>إزاي أطلب؟</summary>
+        <p>اختار القطعة، ودوس «اطلب دلوقتي» هيفتحلك الفورم وهو مليان بالقطعة واللون والعدد. اكتب اسمك ورقمك وعنوانك وطريقة الدفع، وابعت. بنستلم الطلب وهنرد عليك على انستجرام نأكد الشحن والإجمالي.</p>
+      </details>
+      <details>
+        <summary>أدفع إزاي؟</summary>
+        <p>كاش عند الاستلام، أو تحويل على إنستاباي أو محفظة موبايل. بنبعتلك الإجمالي النهائي (القطعة + الشحن) قبل الدفع.</p>
+      </details>
+      <details>
+        <summary>الشحن بكام؟</summary>
+        <p>بيتحسب حسب المحافظة، وبنقولك الرقم النهائي قبل ما تدفع. مفيش مفاجآت بعد الطلب.</p>
+      </details>
+      <details>
+        <summary>الطلب بيوصل إمتى؟</summary>
+        <p>بنأكد الميعاد معاك في الشات قبل الشحن. في إسكندرية بنسلّم بإيدنا.</p>
+      </details>
+      <details>
+        <summary>أقدر أستبدل القطعة؟</summary>
+        <p>أيوه، خلال ٣ أيام من الاستلام لو القطعة مستخدمتش وفي علبتها. التفاصيل في <a href="refund.html">سياسة الاستبدال والاسترجاع</a>.</p>
+      </details>
+      <details>
+        <summary>الأسعار بتتغير؟</summary>
+        <p>الأسعار بالجنيه المصري وقابلة للتغيير، والسعر اللي بنأكده في الشات هو السعر النهائي.</p>
+      </details>
+    </div>
+  </section>
+</main>
 
-  <script src="assets/analytics.js"></script>
-  <script>
-    (function () {
-      var toast = document.getElementById('toast');
-      var timer;
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">VELON</span>
+          <span class="brand-sub">Accessories</span>
+        </a>
+        <p>إكسسوارات بتتعمل بعناية وبتوصل لكل محافظات مصر. الأسعار بالجنيه المصري.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#pieces">القطع</a>
+        <a href="#order">اطلب</a>
+        <a href="#delivery">التوصيل والدفع</a>
+        <a href="#faq">أسئلة شائعة</a>
+        <a href="refund.html">سياسة الاستبدال والاسترجاع</a>
+        <a href="terms.html">الشروط والأحكام</a>
+        <a href="https://www.instagram.com/velon_accessories/" target="_blank" rel="noopener">انستجرام</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> VELON Accessories</span>
+      <span>للطلب والاستفسار: انستجرام <span dir="ltr">@velon_accessories</span></span>
+    </div>
+  </div>
+</footer>
 
-      function track(name, data) {
-        if (typeof window.velonTrack === 'function') window.velonTrack(name, data);
-      }
+<dialog class="lightbox" id="lightbox">
+  <img alt="" id="lightbox-img">
+  <div class="lightbox-bar">
+    <span id="lightbox-name"></span>
+    <span>
+      <a id="lightbox-post" href="#" target="_blank" rel="noopener" style="font-size:12.5px;margin-inline-end:10px">البوست على انستجرام</a>
+      <button type="button" id="lightbox-close">اقفل</button>
+    </span>
+  </div>
+</dialog>
 
-      function showToast(message) {
-        toast.textContent = message;
-        toast.classList.add('show');
-        clearTimeout(timer);
-        timer = setTimeout(function () { toast.classList.remove('show'); }, 2800);
-      }
+<p class="toast" id="toast" role="status" aria-live="polite">تم نسخ الرسالة، الصقها في الشات</p>
 
-      function copy(text) {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          return navigator.clipboard.writeText(text);
-        }
-        return new Promise(function (resolve, reject) {
-          var area = document.createElement('textarea');
-          area.value = text;
-          area.setAttribute('readonly', '');
-          area.style.position = 'fixed';
-          area.style.opacity = '0';
-          document.body.appendChild(area);
-          area.select();
-          try { document.execCommand('copy'); resolve(); }
-          catch (e) { reject(e); }
-          document.body.removeChild(area);
-        });
-      }
-
-      // Tap the name or price: copy the order line, then open the Instagram DM.
-      document.querySelectorAll('.item-link').forEach(function (link) {
-        link.addEventListener('click', function (event) {
-          var order = link.getAttribute('data-order');
-          if (!order) return;
-          event.preventDefault();
-          track('order-tap', { piece: link.getAttribute('data-slug') });
-          var go = function () { window.location.href = link.href; };
-          copy(order).then(function () {
-            showToast('تم نسخ الرسالة، الصقها في الشات');
-            setTimeout(go, 700);
-          }).catch(function () { go(); });
-        });
-      });
-
-      // Tap the photo: open that piece's Instagram post.
-      document.querySelectorAll('a.thumb').forEach(function (link) {
-        link.addEventListener('click', function () {
-          track('post-open', { piece: link.getAttribute('data-post') });
-        });
-      });
-
-      // Share or save the piece photo, so the customer can attach it to the DM.
-      document.querySelectorAll('.share').forEach(function (button) {
-        function run(event) {
-          event.preventDefault();
-          event.stopPropagation();
-          var src = button.getAttribute('data-img');
-          var name = button.getAttribute('data-name');
-          track('photo-share', { piece: name });
-          fetch(src)
-            .then(function (r) { return r.blob(); })
-            .then(function (blob) {
-              var file = new File([blob], name.replace(/\s+/g, '-').toLowerCase() + '.png', { type: 'image/png' });
-              if (navigator.canShare && navigator.canShare({ files: [file] })) {
-                return navigator.share({ files: [file] });
-              }
-              throw new Error('no-share');
-            })
-            .catch(function () {
-              var a = document.createElement('a');
-              a.href = src;
-              a.download = name.replace(/\s+/g, '-').toLowerCase() + '.png';
-              document.body.appendChild(a);
-              a.click();
-              document.body.removeChild(a);
-              showToast('الصورة اتحفظت في جهازك، ابعتها مع الرسالة');
-            });
-        }
-        button.addEventListener('click', run);
-        button.addEventListener('keydown', function (e) {
-          if (e.key === 'Enter' || e.key === ' ') run(e);
-        });
-      });
-
-      var cta = document.querySelector('.cta');
-      if (cta) cta.addEventListener('click', function () { track('instagram-profile'); });
-    })();
-  </script>
+<script src="assets/analytics.js"></script>
+<script src="assets/site.js"></script>
 </body>
 </html>
