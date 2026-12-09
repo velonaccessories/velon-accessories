@@ -111,7 +111,9 @@ var VELON_CONFIG = {
       var chosen = card.querySelector('.variant[aria-pressed="true"]');
 
       if (itemSelect) {
-        itemSelect.value = slug;
+        Array.prototype.forEach.call(itemSelect.options, function (option) {
+          if (option.getAttribute('data-slug') === slug) itemSelect.value = option.value;
+        });
         fillVariants();
       }
       if (qtyInput) qtyInput.value = qtyBox && qtyBox.getValue ? qtyBox.getValue() : 1;
@@ -134,7 +136,9 @@ var VELON_CONFIG = {
       }
       var data = new FormData(form);
       var payload = {};
-      data.forEach(function (value, key) { payload[key] = value; });
+      data.forEach(function (value, key) {
+        if (String(value).trim() !== '') payload[key] = value;
+      });
       payload.access_key = form.querySelector('input[name="access_key"]').value;
       payload.page = window.location.href;
 
